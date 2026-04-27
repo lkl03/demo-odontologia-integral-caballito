@@ -1,2 +1,7 @@
-# demo-odontologia-integral-caballito
-Demo web para Odontología Íntegral Caballito — diseñada por eterlab.
+# Odontología Íntegral Caballito
+
+Sitio web demo diseñado por [eterlab.](https://eterlab.co)
+
+## Editar
+
+Modificá `index.html` para personalizar el sitio.
